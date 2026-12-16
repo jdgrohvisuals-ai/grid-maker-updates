@@ -1,0 +1,9 @@
+{
+ "version": "1.2.1",
+ "shell": 1,
+ "file": "ui-1.2.1.bin",
+ "sha256": "b35d2d09eabc0fc948aa3f481fba8054296f84df69843ccff7cc2ff451f7b8e4",
+ "size": 874386,
+ "notes": "Shows the version number at the bottom of Projects.",
+ "sig": "6T+fthePwF7x3E2TWVemFGlYx4pH3OhM4wBYyvE8d68xSl8oGTDNwWrwT+f7cc2a8SJNSw3oJ9SLJlDSnPcvBg=="
+}
