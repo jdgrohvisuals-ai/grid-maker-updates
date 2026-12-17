@@ -1,9 +1,9 @@
 {
- "version": "1.2.1",
+ "version": "1.3.0",
  "shell": 1,
- "file": "ui-1.2.1.bin",
- "sha256": "b35d2d09eabc0fc948aa3f481fba8054296f84df69843ccff7cc2ff451f7b8e4",
- "size": 874386,
- "notes": "Shows the version number at the bottom of Projects.",
- "sig": "6T+fthePwF7x3E2TWVemFGlYx4pH3OhM4wBYyvE8d68xSl8oGTDNwWrwT+f7cc2a8SJNSw3oJ9SLJlDSnPcvBg=="
+ "file": "ui-1.3.0.bin",
+ "sha256": "28e1aa6b45d773c9c4d183511f45c96fec062b388163489f4b083710af6d6801",
+ "size": 906843,
+ "notes": "New Design panel: text, logos, borders, more layouts, templates, swipe-across slides and a phone preview. Grids can now be 1 to 9 photos.",
+ "sig": "lYOrvGFdC0EMeWCt3rYe56DWtXX9kdhrkJUC38zGHwE2sOSOqYRRB/JrxQ/ljKSyudYAEeDiCv5DP4fCWDNuDg=="
 }
